@@ -19,7 +19,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Yuzhong Wang 
 
   #### Je startniveau:
-  Zwart/Rood 
+  Blauw 
 
   #### Je focus:
   surface plane
